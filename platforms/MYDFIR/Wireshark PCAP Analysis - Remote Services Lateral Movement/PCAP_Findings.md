@@ -25,3 +25,13 @@ The TCP tab confirms the suspicious even more as there was communication between
 <img width="726" height="580" alt="image" src="https://github.com/user-attachments/assets/fd0a7420-92d5-490f-8868-0b7757623b65" />
 
 <img width="723" height="369" alt="image" src="https://github.com/user-attachments/assets/c6d164df-5e32-4794-b8f3-5fdebce10653" />
+
+### 4. Taking a look at SMB2 Activity
+
+Key Fields: Tree Connect Request, Create Request, Session Setup Request, NetShareGetInfo
+
+<img width="358" height="31" alt="image" src="https://github.com/user-attachments/assets/1a5b62db-9b67-4e1b-9124-5f0fa0f10d4d" />
+<img width="212" height="18" alt="image" src="https://github.com/user-attachments/assets/3458fb99-ea5a-4977-a1c6-c773e8247f1b" />
+<img width="180" height="20" alt="image" src="https://github.com/user-attachments/assets/0b6e6a7a-c8cb-4e80-aa98-ebe60e8225a8" />
+
+Packet No. 54 shows us a Tree Connect Request to DESKTOP-CEO and we add this and file name to column for more visibility
