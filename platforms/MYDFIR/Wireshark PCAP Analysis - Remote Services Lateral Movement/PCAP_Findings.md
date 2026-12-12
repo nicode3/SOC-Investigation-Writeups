@@ -11,7 +11,7 @@ We take a look at the **Capture File Properties** to record the timeframe of the
 
 ## 2. Protocol Hierarchy
 We inspect the **Protocol Hierarchy** to identify any protocols that may interest us:
-* **Noted Protocols:** `LLDP`, `DNS`, `HTTP`, `TLS`, `ARP`
+* **Noted Protocols:** `LLDP`, `DNS`, `HTTP`, `TLS`, `ARP`, `SMB`
 
 <img width="931" height="662" alt="image" src="https://github.com/user-attachments/assets/df860be7-18da-4fe2-8c5c-dce750d07c44" />
 
@@ -35,3 +35,12 @@ Key Fields: Tree Connect Request, Create Request, Session Setup Request, NetShar
 <img width="180" height="20" alt="image" src="https://github.com/user-attachments/assets/0b6e6a7a-c8cb-4e80-aa98-ebe60e8225a8" />
 
 Packet No. 54 shows us a Tree Connect Request to DESKTOP-CEO and we add this and file name to column for more visibility
+
+<img width="989" height="51" alt="image" src="https://github.com/user-attachments/assets/5d646e7a-55c6-4cfb-acb2-0f5723f878f3" />
+
+Packet No. 56 give us a named pipe "srvsvc" which are used to communicate between processes on the same computer. We'll also add the filename to the column.
+
+
+
+
+
